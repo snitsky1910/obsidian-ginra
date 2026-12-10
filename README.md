@@ -4,11 +4,12 @@ A calm Obsidian theme: your notes sit on one rounded card, framed by your accent
 
 *Deutsch weiter unten.*
 
-![Ginra](screenshot.png)
+![Ginra in dark and light mode](screenshot.png)
 
 ## Features
 
-- **Accent frame** – window, ribbon, tab bars and status bar sit on a soft frame tinted with your accent colour. The panes form one card with rounded corners and a thin outline in a light accent colour. The panes themselves stay neutral: dark grey in dark mode, light grey (never pure white) in light mode.
+- **Accent frame** – window, ribbon, tab bars and status bar sit on a soft pastel frame in your accent colour. The panes form one card with rounded corners and a thin outline in a light accent colour.
+- **Calm surfaces** – the note stays neutral (dark grey in dark mode, light grey – never pure white – in light mode). File explorer and outline get a faint tint of your accent colour and are never darker than the note.
 - **Tabs** – tabs sit directly on the frame, separated by thin lines. The active tab is a small rounded card: raised in light mode, softly tinted in dark mode.
 - **File explorer & outline** – calm indentation guides in a light accent colour, a highlight that never covers the guides (also for the context menu), and folders in a lighter accent colour.
 - **File icons** – icons for folders, notes, PDFs, images, video, audio, archives, code, spreadsheets, canvases, bases and Excalidraw drawings.
@@ -52,7 +53,8 @@ Requires Obsidian 1.15 or newer.
 
 **Ginra** ist ein ruhiges Obsidian-Theme: Deine Notizen liegen auf einer abgerundeten Fläche, umrahmt von deiner Akzentfarbe.
 
-- **Rahmen in Akzentfarbe:** Die Flächen bilden eine abgerundete Karte mit feinem Rand in heller Akzentfarbe. Die Flächen selbst bleiben neutral, im Dark-Mode dunkelgrau, im Light-Mode leicht gräulich.
+- **Rahmen in Akzentfarbe:** Ein weicher Pastell-Rahmen in deiner Akzentfarbe. Die Flächen bilden eine abgerundete Karte mit feinem Rand in heller Akzentfarbe.
+- **Ruhige Flächen:** Die Notiz bleibt neutral, im Dark-Mode dunkelgrau, im Light-Mode leicht gräulich. Dateiexplorer und Gliederung haben einen leichten Hauch der Akzentfarbe und sind nie dunkler als die Notiz.
 - **Tabs:** Die Tabs stehen direkt auf dem Rahmen, getrennt durch feine Linien. Der aktive Tab ist eine kleine abgerundete Karte.
 - **Dateiexplorer und Gliederung:** Ruhige Linien in heller Akzentfarbe. Die Markierung überdeckt die Linien nie, auch nicht beim Kontextmenü.
 - **Datei-Symbole:** Symbole für Ordner, Notizen, PDFs, Bilder, Excalidraw-Zeichnungen und mehr.
