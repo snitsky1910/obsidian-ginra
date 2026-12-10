@@ -64,4 +64,4 @@ Requires Obsidian 1.15 or newer.
 
 ## License
 
-[MIT](LICENSE). Lucide icons: ISC License (see LICENSE).
+[MIT](LICENSE). Lucide icons: ISC License (see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)).
