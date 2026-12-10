@@ -39,7 +39,7 @@ settings:
     type: variable-themed-color
     format: hex
     opacity: false
-    default-light: '#cfcbea'
+    default-light: '#e9ddf0'
     default-dark: '#342a36'
   -
     id: ginra-heading-files
@@ -126,8 +126,9 @@ body {
   /* neutral dark surfaces */
   --background-primary: #1f1f22;
   --background-primary-alt: #1a1a1d;
-  --background-secondary: #1a1a1d;
-  --background-secondary-alt: #161619;
+  /* navigation and outline: a faint accent tint, never darker than the note */
+  --background-secondary: color-mix(in srgb, var(--interactive-accent) 6%, #1f1f22);
+  --background-secondary-alt: color-mix(in srgb, var(--interactive-accent) 9%, #1f1f22);
 
   /* frame: a light, greyish surface with a soft hint of the accent –
      lighter than the panes, like a translucent layer */
@@ -142,7 +143,7 @@ body {
   /* file explorer & outline */
   --ginra-folder: var(--ginra-soft);
   /* light accent line: outline of the card, dividers and indentation guides */
-  --ginra-line: color-mix(in srgb, var(--interactive-accent) 16%, var(--ginra-frame));
+  --ginra-line: color-mix(in srgb, var(--interactive-accent) 8%, #4a4750);
   --ginra-guide: var(--ginra-line);
   --ginra-item-hover: color-mix(in srgb, var(--interactive-accent) 9%, transparent);
   --ginra-item-active: color-mix(in srgb, var(--interactive-accent) 15%, transparent);
@@ -153,18 +154,20 @@ body {
   /* slightly grey surfaces, never pure white */
   --background-primary: #f5f5f7;
   --background-primary-alt: #ececf0;
-  --background-secondary: #eeeef1;
-  --background-secondary-alt: #e6e6ea;
+  /* navigation and outline: a very light pastel tint, never darker than the note */
+  --background-secondary: color-mix(in srgb, var(--interactive-accent) 5%, #f8f8fa);
+  --background-secondary-alt: color-mix(in srgb, var(--interactive-accent) 8%, #f3f3f6);
 
-  --ginra-frame-base: #e2e2e9;
-  --ginra-frame: color-mix(in srgb, var(--interactive-accent) var(--ginra-frame-strength), var(--ginra-frame-base));
+  /* frame: a light pastel of the accent colour */
+  --ginra-frame-base: #ededf2;
+  --ginra-frame: color-mix(in srgb, var(--interactive-accent) calc(var(--ginra-frame-strength) * 0.45), var(--ginra-frame-base));
   --ginra-frame-text: color-mix(in srgb, var(--interactive-accent) 55%, #34343c);
   --ginra-frame-hover: color-mix(in srgb, var(--ginra-frame) 88%, #000000);
 
   --ginra-soft: color-mix(in srgb, var(--text-accent) 85%, #000000);
   --ginra-folder: var(--ginra-soft);
   /* light accent line: outline of the card, dividers and indentation guides */
-  --ginra-line: color-mix(in srgb, var(--interactive-accent) 28%, var(--ginra-frame-base));
+  --ginra-line: color-mix(in srgb, var(--interactive-accent) 18%, #e4e4ea);
   --ginra-guide: var(--ginra-line);
   --ginra-item-hover: color-mix(in srgb, var(--interactive-accent) 12%, transparent);
   --ginra-item-active: color-mix(in srgb, var(--interactive-accent) 20%, transparent);
@@ -181,19 +184,20 @@ body.ginra-frame-custom {
 }
 
 .theme-light.ginra-frame-custom {
-  --ginra-frame-custom-color: #cfcbea;
+  --ginra-frame-custom-color: #e9ddf0;
 }
 
 body.ginra-no-frame {
-  --ginra-frame: var(--background-secondary-alt);
   --ginra-frame-text: var(--text-muted);
 }
 
 .theme-dark.ginra-no-frame {
+  --ginra-frame: #29292d;
   --ginra-frame-hover: color-mix(in srgb, var(--ginra-frame) 88%, #ffffff);
 }
 
 .theme-light.ginra-no-frame {
+  --ginra-frame: #e6e6ea;
   --ginra-frame-hover: color-mix(in srgb, var(--ginra-frame) 92%, #000000);
 }
 
