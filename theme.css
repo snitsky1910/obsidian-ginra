@@ -124,11 +124,12 @@ body {
 
 .theme-dark {
   /* neutral dark surfaces */
-  --background-primary: #1f1f22;
-  --background-primary-alt: #1a1a1d;
+  /* the note: dark grey with a breath of the accent colour */
+  --background-primary: color-mix(in srgb, var(--interactive-accent) 2%, #1e1e1e);
+  --background-primary-alt: color-mix(in srgb, var(--interactive-accent) 2%, #1a1a1a);
   /* navigation and outline: a faint accent tint, never darker than the note */
-  --background-secondary: color-mix(in srgb, var(--interactive-accent) 6%, #1f1f22);
-  --background-secondary-alt: color-mix(in srgb, var(--interactive-accent) 9%, #1f1f22);
+  --background-secondary: color-mix(in srgb, var(--interactive-accent) 6%, #1e1e1e);
+  --background-secondary-alt: color-mix(in srgb, var(--interactive-accent) 9%, #1e1e1e);
 
   /* frame: a light, greyish surface with a soft hint of the accent –
      lighter than the panes, like a translucent layer */
@@ -784,6 +785,8 @@ body {
 
 /* darker backdrop while a sidebar is open */
 body.is-mobile {
+  /* same light accent line as on desktop for all dividers */
+  --divider-color: var(--ginra-line);
   --background-modifier-cover: rgba(0, 0, 0, 0.65);
   --ginra-pill-start: 28px;
 }
@@ -794,7 +797,7 @@ body.is-mobile .workspace-drawer-backdrop {
 
 /* a thin line under the tab bar, matching the sidebar header */
 body.is-mobile .workspace-tab-header-container {
-  border-bottom: 1px solid var(--background-modifier-border);
+  border-bottom: 1px solid var(--ginra-line);
 }
 
 /* ---------------------------------------------------------
@@ -811,11 +814,11 @@ body.is-mobile .workspace-drawer {
 }
 
 body.is-mobile .workspace-drawer.mod-primary {
-  border-inline-end: 1px solid var(--background-modifier-border) !important;
+  border-inline-end: 1px solid var(--ginra-line) !important;
 }
 
 body.is-mobile .workspace-drawer.mod-secondary {
-  border-inline-start: 1px solid var(--background-modifier-border) !important;
+  border-inline-start: 1px solid var(--ginra-line) !important;
 }
 
 body.is-mobile .workspace-drawer-inner,
@@ -845,7 +848,7 @@ body.is-tablet .workspace-drawer-tab-options {
   height: var(--header-height);
   margin: 0 !important;
   padding: 0 !important;
-  border-bottom: 1px solid var(--background-modifier-border) !important;
+  border-bottom: 1px solid var(--ginra-line) !important;
 }
 
 body.is-tablet .workspace-drawer-tab-select {
