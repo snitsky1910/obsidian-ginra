@@ -779,6 +779,14 @@ body {
   --code-punctuation: #080808;
 }
 
+/* tables inside callouts: the header row takes the callout colour too
+   (Obsidian only recolours the body lines, so the header lines stayed grey) */
+body .callout {
+  --table-header-border-color: var(--table-border-color);
+  --table-header-background: color-mix(in srgb, var(--callout-color) 12%, transparent);
+  --table-header-background-hover: var(--table-header-background);
+}
+
 /* =========================================================
    6. TABLET & PHONE
    ========================================================= */
